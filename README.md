@@ -1,40 +1,133 @@
 # WedoOS
 
-Sistema operacional reutilizável para empresas organizarem contexto, memória, propostas,
-clientes, projetos, transcrições, conteúdo, marketing e operação comercial com agentes de IA.
+Sistema operacional reutilizável para empresas trabalharem com agentes de IA sem espalhar contexto,
+decisões e dados comerciais por conversas isoladas.
 
-Este repositório é o **produto-base**. Ele não deve armazenar dados reais de nenhuma
-empresa instalada. Cada organização trabalha em um repositório privado separado, criado por
-`/instalar`, chamado de Workspace.
+O WedoOS reúne skills para operação, propostas, projetos, transcrições, conteúdo, SEO, mídia paga,
+sites, dados, crescimento e RevOps. A distribuição permanece genérica; cada empresa usa um
+**Workspace privado** separado.
 
-## Começar
+> Status: versão inicial em desenvolvimento. Schemas e fluxos ainda podem mudar antes da primeira
+> versão estável.
 
-1. Clone o WedoOS e abra a pasta no Codex ou Claude Code.
-2. Execute `/instalar` e escolha onde criar o Workspace privado.
-3. Responda à entrevista; os dados são escritos no Workspace, não neste repositório.
-4. Abra o Workspace para trabalhar e use `/iniciar` e `/atualizar`.
+## Produto e Workspace
 
-O clone não executa scripts nem instala integrações automaticamente. Dependências e
-credenciais são configuradas somente quando uma capacidade precisar delas.
+```text
+WedoOS                         Empresa-Workspace
+├── skills                    ├── contexto
+├── schemas                   ├── memoria
+├── templates       ───────▶  ├── propostas
+├── metodologia               ├── clientes
+├── avaliações                ├── projetos
+└── migrações                 ├── transcricoes
+                              └── crm
+```
 
-## Princípios
+O repositório WedoOS não deve conter clientes, transcrições, identidade visual, estratégia ou
+credenciais de uma empresa instalada. Esses dados pertencem exclusivamente ao Workspace.
 
-- Uma informação tem uma fonte de verdade.
+## Por que existe
+
+- Contexto empresarial durável e revisável.
+- Uma fonte de verdade para propostas, clientes e projetos.
+- Transcrições preservadas e conhecimento promovido somente após revisão.
+- Citações e decisões rastreáveis até a fonte.
+- Skills especializadas sem duplicação de capacidades.
+- CRM derivado dos mesmos arquivos, em vez de uma base paralela.
+- Atualizações do sistema sem substituir os dados da empresa.
+
+## Começo rápido
+
+1. Clone este repositório.
+2. Abra a pasta no Codex ou Claude Code.
+3. Execute `/instalar`.
+4. Escolha o nome, caminho e privacidade do novo Workspace.
+5. Responda à entrevista inicial.
+6. Abra o Workspace criado e execute `/iniciar`.
+
+O clone não executa scripts, instala dependências ou conecta serviços automaticamente. Cada
+integração é configurada quando uma capacidade realmente precisar dela.
+
+## Comandos principais
+
+| Comando | Função |
+|---|---|
+| `/instalar` | Cria um Workspace e configura a organização por entrevista. |
+| `/iniciar` | Abre uma sessão mostrando continuidade, prazos e prioridades. |
+| `/atualizar` | Propõe alterações de memória e contexto ao encerrar o trabalho. |
+| `/sincronizar` | Atualiza o runtime do Workspace com preview, backup e validação. |
+| `/validar-workspace` | Verifica estrutura, versões, schemas, links e segurança. |
+| `/nova-entidade` | Cria proposta, cliente ou projeto com ID e arquivos canônicos. |
+| `/processar-transcricoes` | Extrai fatos, tarefas, decisões e citações com fontes. |
+| `/planejar-entregavel` | Aprova a narrativa página a página antes da produção. |
+| `/gerar-proposta` | Produz proposta a partir de roteiro e dados aprovados. |
+| `/mapear-rotinas` | Identifica o que eliminar, simplificar, assistir ou automatizar. |
+
+## Famílias de capacidades
+
+- **Comercial:** pesquisa, qualificação, proposta, sales enablement e handoff.
+- **Conteúdo:** estratégia, produção, carrossel, revisão e publicação.
+- **SEO:** técnico, editorial, local, programático, schema e visibilidade em IA.
+- **Anúncios:** estratégia, campanhas, criativos, mensuração e otimização.
+- **Sites:** contexto, arquitetura, copy, CRO, construção e QA.
+- **Dados:** análise, tracking, métricas e experimentos.
+- **Crescimento:** lançamento, preço, aquisição, lifecycle e retenção.
+- **RevOps:** funil, scoring, routing, tarefas, recebimentos e CRM derivado.
+
+Consulte `sistema/catalogo-skills/INVENTARIO.md` para cobertura e pendências das fontes estudadas.
+
+## Princípios operacionais
+
+- Informação material possui fonte e data.
 - Transcrição bruta nunca é sobrescrita.
-- Resumo, histórico e tarefa mantêm referência à fonte.
-- Aspas só contêm falas literais verificadas.
-- Roteiros de sites, decks e documentos precisam de aprovação antes da geração.
-- O futuro CRM lê os arquivos do sistema; ele não cria uma base paralela.
+- Aspas contêm somente fala literal verificável.
+- Fato, cálculo, observação, inferência e hipótese são diferentes.
+- Ação externa relevante exige preview e confirmação.
+- Referência de layout não se torna identidade visual automaticamente.
+- Site, deck ou documento multipágina exige storyboard aprovado.
+- Assinatura, vencimento e recebimento são eventos distintos.
+- O CRM é uma visão; registros do Workspace são a fonte de verdade.
 
-## Produto e instalação
+## Estrutura do repositório
 
-- `.agents/skills/`: capacidades canônicas distribuídas.
-- `sistema/schemas/`: contratos de dados mantidos pelo produto.
-- `sistema/templates/workspace/`: esqueleto limpo de uma instalação.
-- `sistema/templates/entidade/`: esqueleto de proposta, cliente ou projeto.
-- `sistema/metodologia/`: regras compartilhadas pelas skills.
-- `sistema/evals/`: cenários de avaliação.
-- `docs/`: arquitetura, segurança, atualização e roadmap.
+```text
+.agents/skills/                  skills canônicas e referências
+sistema/schemas/                 contratos de dados
+sistema/templates/workspace/     instalação limpa
+sistema/templates/entidade/      proposta, cliente e projeto
+sistema/metodologia/             evidência e qualidade
+sistema/catalogo-skills/         fusões, cobertura e pendências
+sistema/evals/                   cenários de comportamento
+docs/                            arquitetura e roadmap
+ATTRIBUTIONS/                    avisos de terceiros
+```
 
-Um Workspace contém `contexto/`, `memoria/`, `propostas/`, `clientes/`, `projetos/`,
-`transcricoes/`, `crm/` e sua própria configuração privada.
+`.claude/skills` aponta para `.agents/skills`, mantendo uma única cópia das capacidades.
+
+## Privacidade e segurança
+
+- Não versione `.env`, tokens, chaves ou credenciais.
+- Workspaces empresariais devem ser privados por padrão.
+- Integrações devem usar o mecanismo seguro do ambiente, nunca arquivos Markdown.
+- Automações podem importar material bruto, mas não promovem fatos sem revisão.
+- `/sincronizar` não altera contexto, memória, entidades ou transcrições.
+
+Veja `SECURITY.md` antes de disponibilizar uma instalação.
+
+## Desenvolvimento e validação
+
+Toda skill possui nome e gatilho claros, workflow, saída, checkpoints e referências condicionais.
+Antes de aceitar uma fusão, verifique os cenários em `sistema/evals/` e execute validações de
+frontmatter, links, schemas e ausência de segredos.
+
+## Origens e atribuições
+
+O WedoOS sintetiza aprendizados obtidos durante a análise de RatosOS, MazyOS e Marketing Skills.
+A implementação e a redação são próprias. Componentes derivados de material sob licença MIT mantêm
+os avisos aplicáveis em `ATTRIBUTIONS/`.
+
+## Licença
+
+Uma licença própria ainda não foi escolhida. Até que exista um arquivo `LICENSE`, o conteúdo não é
+concedido sob uma licença open source. Isso deve ser resolvido antes de promover o repositório para
+uso público amplo.
