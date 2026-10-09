@@ -1,0 +1,14 @@
+schema_version: 1
+tarefas:
+  - id: tarefa-NNN
+    descricao: Descrição objetiva
+    responsavel: null
+    status: aberta # aberta | bloqueada | concluida | cancelada
+    prioridade: media # baixa | media | alta | urgente
+    criada_em: AAAA-MM-DD
+    vencimento: null
+    concluida_em: null
+    origem:
+      fonte_id: null
+      trecho: null
+

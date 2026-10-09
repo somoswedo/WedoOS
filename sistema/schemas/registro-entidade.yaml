@@ -1,0 +1,42 @@
+# Schema de referência. Copie para registro.yaml e remova comentários desnecessários.
+schema_version: 1
+id: prop-AAAA-NNN
+tipo: proposta # proposta | cliente | projeto
+nome: Nome da entidade
+slug: nome-da-entidade
+status: contato
+criado_em: AAAA-MM-DD
+atualizado_em: AAAA-MM-DD
+ultima_interacao: AAAA-MM-DD
+
+comercial:
+  etapa: contato
+  temperatura: morno # frio | morno | quente
+  probabilidade: 40
+  valor: null
+  moeda: BRL
+  origem: null
+  data_entrada: AAAA-MM-DD
+  data_fechamento: null
+  data_entrega: null
+  motivo_perda: null
+
+proxima_acao:
+  descricao: null
+  responsavel: null
+  vencimento: null
+
+marca:
+  modo: principal # principal | co-branded | submarca | independente
+  guia: null
+
+relacoes:
+  proposta_origem: null
+  cliente: null
+  projetos: []
+  fontes: []
+
+privacidade:
+  nivel: interno # publico | interno | confidencial
+  permitir_uso_externo: false
+

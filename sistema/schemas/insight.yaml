@@ -1,0 +1,15 @@
+schema_version: 1
+id: insight-NNN
+entidade_id: null
+categoria: dor # dor | objetivo | objecao | decisao | fato | tarefa | citacao | inferencia
+conteudo: null
+natureza: declarado # literal | parafrase | declarado | verificado | inferencia
+confianca: baixa # baixa | media | alta
+fontes:
+  - fonte_id: null
+    participante: null
+    timestamp: null
+    trecho: null
+validado_por: null
+validado_em: null
+

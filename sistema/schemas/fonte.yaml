@@ -1,0 +1,13 @@
+schema_version: 1
+id: fonte-AAAA-MM-DD-entidade-assunto
+tipo: transcricao # transcricao | email | mensagem | documento | pesquisa | web
+titulo: null
+data: AAAA-MM-DD
+arquivo: null
+url: null
+entidade_id: null
+participantes: []
+privacidade: interno
+status: original # original | processada | revisada
+hash: null
+

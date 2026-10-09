@@ -1,0 +1,21 @@
+schema_version: 1
+workspace:
+  nome: null
+  organizacao: null
+  criado_em: null
+  privacidade: privado
+engine:
+  nome: WedoOS
+  versao: 0.1.0-dev
+  origem: null
+paths:
+  contexto: contexto
+  memoria: memoria
+  clientes: clientes
+  propostas: propostas
+  projetos: projetos
+  transcricoes: transcricoes
+  crm: crm
+runtime:
+  codex: true
+  claude: true

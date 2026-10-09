@@ -1,0 +1,11 @@
+schema_version: 1
+recebimentos:
+  - id: recebimento-NNN
+    descricao: Parcela ou marco
+    valor: 0
+    moeda: BRL
+    vencimento: AAAA-MM-DD
+    status: pendente # pendente | recebido | atrasado | cancelado
+    recebido_em: null
+    referencia: null
+
