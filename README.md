@@ -7,6 +7,8 @@ O WedoOS reúne skills para operação, propostas, projetos, transcrições, con
 sites, dados, crescimento e RevOps. A distribuição permanece genérica; cada empresa usa um
 **Workspace privado** separado.
 
+> Acesso: repositório privado. O proprietário concede acesso individualmente pelo GitHub.
+
 > Status: versão inicial em desenvolvimento. Schemas e fluxos ainda podem mudar antes da primeira
 > versão estável.
 
@@ -126,8 +128,8 @@ O WedoOS sintetiza aprendizados obtidos durante a análise de RatosOS, MazyOS e 
 A implementação e a redação são próprias. Componentes derivados de material sob licença MIT mantêm
 os avisos aplicáveis em `ATTRIBUTIONS/`.
 
-## Licença
+## Uso e propriedade
 
-Uma licença própria ainda não foi escolhida. Até que exista um arquivo `LICENSE`, o conteúdo não é
-concedido sob uma licença open source. Isso deve ser resolvido antes de promover o repositório para
-uso público amplo.
+Este é um repositório privado e não possui licença open source. Acesso ao GitHub não transfere
+titularidade nem concede permissão para redistribuir, sublicenciar ou publicar o conteúdo. Materiais
+de terceiros continuam sujeitos aos respectivos avisos em `ATTRIBUTIONS/`.

@@ -2,8 +2,9 @@
 
 ## WedoOS
 
-Distribuição compartilhável. Guarda skills, schemas, templates, metodologia, avaliações,
-documentação e migrações. Não guarda contexto ou operação de uma empresa real.
+Produto-base privado. Guarda skills, schemas, templates, metodologia, avaliações, documentação e
+migrações. Pode ser compartilhado individualmente pelo proprietário e não guarda contexto ou operação
+de uma empresa real.
 
 ## Workspace
 
