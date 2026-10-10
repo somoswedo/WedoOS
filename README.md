@@ -12,6 +12,9 @@ sites, dados, crescimento e RevOps. Cada empresa clona o produto diretamente na 
 > Status: versão inicial em desenvolvimento. Schemas e fluxos ainda podem mudar antes da primeira
 > versão estável.
 
+Se esta raiz já contém `wedos.config.yaml`, ela é um Workspace instalado. Consulte `WORKSPACE.md`
+para o estado da organização e use `/iniciar` no trabalho diário.
+
 ## Uma pasta, dois remotos
 
 ```text
