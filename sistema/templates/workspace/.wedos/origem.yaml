@@ -1,5 +1,7 @@
 engine: WedoOS
 engine_version: 0.1.0-dev
-engine_source: null
+upstream: https://github.com/pedroipereira/WedoOS
+upstream_branch: main
+workspace_origin: null
 installed_at: null
 last_sync_at: null

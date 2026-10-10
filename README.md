@@ -4,29 +4,37 @@ Sistema operacional reutilizável para empresas trabalharem com agentes de IA se
 decisões e dados comerciais por conversas isoladas.
 
 O WedoOS reúne skills para operação, propostas, projetos, transcrições, conteúdo, SEO, mídia paga,
-sites, dados, crescimento e RevOps. A distribuição permanece genérica; cada empresa usa um
-**Workspace privado** separado.
+sites, dados, crescimento e RevOps. Cada empresa clona o produto diretamente na pasta que será seu
+**Workspace privado**; `/instalar` acrescenta os dados operacionais na mesma raiz.
 
 > Acesso: repositório privado. O proprietário concede acesso individualmente pelo GitHub.
 
 > Status: versão inicial em desenvolvimento. Schemas e fluxos ainda podem mudar antes da primeira
 > versão estável.
 
-## Produto e Workspace
+## Uma pasta, dois remotos
 
 ```text
-WedoOS                         Empresa-Workspace
-├── skills                    ├── contexto
-├── schemas                   ├── memoria
-├── templates       ───────▶  ├── propostas
-├── metodologia               ├── clientes
-├── avaliações                ├── projetos
-└── migrações                 ├── transcricoes
-                              └── crm
+Empresa-Workspace/
+├── .agents/skills/       capacidades vindas do WedoOS
+├── sistema/              schemas, templates e metodologia
+├── contexto/             dados da empresa criados por /instalar
+├── memoria/
+├── propostas/
+├── clientes/
+├── projetos/
+├── transcricoes/
+├── crm/
+└── wedos.config.yaml
 ```
 
-O repositório WedoOS não deve conter clientes, transcrições, identidade visual, estratégia ou
-credenciais de uma empresa instalada. Esses dados pertencem exclusivamente ao Workspace.
+É uma única pasta e um único histórico local. O Git distingue dois destinos:
+
+- `upstream`: produto-base `pedroipereira/WedoOS`, somente para receber atualizações.
+- `origin`: repositório privado do Workspace, para enviar o trabalho da empresa.
+
+O WedoOS-base não contém clientes, transcrições, identidade, estratégia ou credenciais. Esses
+diretórios aparecem somente nos clones que executaram `/instalar`.
 
 ## Por que existe
 
@@ -40,12 +48,21 @@ credenciais de uma empresa instalada. Esses dados pertencem exclusivamente ao Wo
 
 ## Começo rápido
 
-1. Clone este repositório.
-2. Abra a pasta no Codex ou Claude Code.
-3. Execute `/instalar`.
-4. Escolha o nome, caminho e privacidade do novo Workspace.
-5. Responda à entrevista inicial.
-6. Abra o Workspace criado e execute `/iniciar`.
+1. Escolha o nome da pasta do Workspace.
+2. Clone o WedoOS diretamente com esse nome:
+
+   ```bash
+   git clone https://github.com/pedroipereira/WedoOS.git Empresa-Workspace
+   cd Empresa-Workspace
+   ```
+
+3. Abra essa mesma pasta no Codex ou Claude Code.
+4. Execute `/instalar` e responda à entrevista.
+5. Autorize, se desejar, a criação do repositório privado do Workspace.
+6. Nas próximas sessões, execute `/iniciar`.
+
+Não crie uma pasta `WedoOS` dentro do Workspace. Não clone um segundo repositório. O nome passado ao
+último argumento de `git clone` é o nome da pasta local; o instalador converte esse clone no Workspace.
 
 O clone não executa scripts, instala dependências ou conecta serviços automaticamente. Cada
 integração é configurada quando uma capacidade realmente precisar dela.
@@ -54,7 +71,7 @@ integração é configurada quando uma capacidade realmente precisar dela.
 
 | Comando | Função |
 |---|---|
-| `/instalar` | Cria um Workspace e configura a organização por entrevista. |
+| `/instalar` | Converte o clone atual em Workspace e configura a organização. |
 | `/iniciar` | Abre uma sessão mostrando continuidade, prazos e prioridades. |
 | `/atualizar` | Propõe alterações de memória e contexto ao encerrar o trabalho. |
 | `/sincronizar` | Atualiza o runtime do Workspace com preview, backup e validação. |
@@ -112,7 +129,7 @@ ATTRIBUTIONS/                    avisos de terceiros
 - Workspaces empresariais devem ser privados por padrão.
 - Integrações devem usar o mecanismo seguro do ambiente, nunca arquivos Markdown.
 - Automações podem importar material bruto, mas não promovem fatos sem revisão.
-- `/sincronizar` não altera contexto, memória, entidades ou transcrições.
+- `/sincronizar` recebe mudanças de `upstream` e envia resultados somente a `origin`.
 
 Veja `SECURITY.md` antes de disponibilizar uma instalação.
 

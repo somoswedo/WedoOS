@@ -6,5 +6,8 @@ node_modules/
 dist/
 .origem
 .instalacoes/
+privado/
+transcricoes/privadas/
+.wedos/backups/
 *.key
 *.pem

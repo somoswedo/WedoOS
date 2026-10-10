@@ -5,10 +5,16 @@ description: Cria ou reconfigura um Workspace privado do WedoOS, entrevistando o
 
 # Instalar o WedoOS
 
-Determine se o usuário está no produto-base ou num Workspace. No produto-base, crie uma pasta ou
-repositório irmão a partir de `sistema/templates/workspace/`; nunca preencha contexto na distribuição.
-Num Workspace existente, leia o contexto e preserve campos já preenchidos. Conduza uma pergunta por
-vez. Não instale dependências nem conecte serviços sem necessidade.
+Instale na própria raiz aberta. O fluxo esperado é o usuário clonar WedoOS usando o nome desejado para
+o Workspace, abrir essa pasta e executar `/instalar`. Não crie pasta filha, repositório irmão,
+submódulo nem segunda cópia das skills.
+
+Detecte o estado:
+
+- Sem `wedos.config.yaml`: clone limpo a transformar em Workspace.
+- Com `wedos.config.yaml`: Workspace existente a reconfigurar; preserve dados preenchidos.
+
+Conduza uma pergunta por vez. Não instale dependências nem conecte serviços sem necessidade.
 Use `references/entrevista.md` para aprofundar cada bloco sem transformar a instalação em formulário.
 
 Reúna e confirme:
@@ -22,10 +28,18 @@ Reúna e confirme:
    dados, crescimento e integrações.
 7. Codex, Claude Code ou ambos.
 
-Antes de criar, confirme nome, caminho, privacidade e se deve iniciar Git. Mostre um resumo antes de
-escrever. Depois de aprovado, copie o template, as skills e os componentes de runtime necessários;
-preencha apenas os arquivos cabíveis, gere `wedos.config.yaml` e `.wedos/origem.yaml`, valide a ponte
-de skills e liste configurações opcionais ainda pendentes.
+Antes de escrever, confirme organização, nome do Workspace, privacidade, remoto privado desejado e
+conta/organização do GitHub. Mostre um resumo. Depois da aprovação:
+
+1. Expanda `sistema/templates/workspace/` na raiz sem substituir arquivos preenchidos.
+2. Preencha contexto e `wedos.config.yaml` apenas com informações confirmadas.
+3. Renomeie o remoto atual `origin` para `upstream`, preservando a URL do WedoOS.
+4. Crie ou conecte o repositório privado do Workspace como novo `origin`, somente com autorização.
+5. Faça commit inicial da instalação e push após mostrar arquivos e destino.
+6. Valide boot, skills, schemas, remotos e ausência de segredos.
+
+Se `origin` e `upstream` já existirem, não os recrie. Nunca envie dados a `upstream`. O WedoOS-base
+permanece sem diretórios operacionais, reduzindo conflitos quando o Workspace recebe atualizações.
 
 Não solicite tokens antecipadamente. Cada integração cuida da própria configuração na
 primeira utilização.

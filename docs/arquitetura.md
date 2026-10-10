@@ -8,14 +8,18 @@ de uma empresa real.
 
 ## Workspace
 
-Repositório privado de uma organização. Guarda contexto, memória, entidades, fontes, transcrições,
-entregáveis e visões derivadas. Recebe uma cópia versionada das skills e do runtime necessário.
+Clone do WedoOS transformado, na própria raiz, em repositório privado de uma organização. Guarda
+runtime e dados operacionais no mesmo checkout, sem pasta interna, submódulo ou cópia paralela.
+
+O clone começa com `origin` apontando para WedoOS. `/instalar` renomeia esse remoto para `upstream`
+e configura o repositório privado da organização como novo `origin`.
 
 ## Atualização
 
-`/sincronizar` compara a versão declarada em `wedos.config.yaml` com a distribuição escolhida.
-Pode atualizar `.agents/skills/`, schemas, metodologia e templates. Não substitui `contexto/`,
-`memoria/`, entidades ou assets. Mudança estrutural exige backup, preview e migração explícita.
+`/sincronizar` compara o clone com `upstream/main`, mostra o diff e integra as mudanças por merge.
+Como o produto-base não contém diretórios operacionais, atualizações normais não tocam `contexto/`,
+`memoria/` ou entidades. Mudança estrutural exige backup, preview e migração explícita. Push é feito
+somente para `origin`.
 
 ## Nomes
 

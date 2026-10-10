@@ -1,17 +1,20 @@
-# WedoOS · desenvolvimento do produto
+# WedoOS · produto e Workspace
 
 ## Boot
 
-Este repositório é a distribuição genérica. Não grave nele dados de uma empresa instalada.
-Para usar o sistema numa organização, execute `/instalar` e trabalhe no Workspace criado.
+Se `wedos.config.yaml` não existir, esta raiz é o produto-base ou um clone ainda não instalado. Não
+grave dados empresariais antes de `/instalar`. Se existir, esta mesma raiz é um Workspace.
 
-No desenvolvimento do produto, leia somente:
+No produto-base, leia somente:
 
 1. `README.md`
 2. `docs/arquitetura.md`
 3. `sistema/catalogo-skills/INVENTARIO.md`
 
 Não confunda exemplos e templates com dados reais.
+
+No Workspace, leia primeiro `contexto/empresa.md`, `contexto/preferencias.md` e `contexto/agora.md`.
+Depois, abra somente entidades e fontes necessárias ao pedido.
 
 ## Compatibilidade e skills
 

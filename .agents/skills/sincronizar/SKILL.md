@@ -5,18 +5,20 @@ description: Atualiza um Workspace a partir de uma versão do WedoOS sem sobresc
 
 # Sincronizar Workspace
 
-Confirme que o diretório atual contém `wedos.config.yaml` e `.wedos/origem.yaml`. Resolva a origem e
-a versão desejada do WedoOS. Nunca atualize diretamente contexto, memória, entidades, transcrições,
-assets, entregas ou segredos.
+Confirme que a raiz contém `wedos.config.yaml`, `.wedos/origem.yaml` e os remotos `origin` e
+`upstream`. `origin` é o Workspace privado; `upstream` é o WedoOS-base. Nunca envie commits do
+Workspace para `upstream` nem atualize diretamente contexto, memória, entidades, transcrições,
+assets, entregas ou segredos durante a sincronização.
 
-1. Leia versão instalada, versão alvo e changelog/migrações.
-2. Faça backup dos arquivos de runtime que serão substituídos.
-3. Compare skills, schemas, templates e metodologia; classifique adição, modificação e remoção.
-4. Mostre o diff resumido, incompatibilidades e migrações necessárias.
-5. Aguarde aprovação.
-6. Atualize runtime, preserve customizações identificadas e aplique migrações versionadas.
-7. Valide links, frontmatter, schemas e boot.
-8. Registre versão, data e resultado em `.wedos/origem.yaml` e no histórico técnico.
+1. Exija árvore limpa ou identifique mudanças locais e pare antes de misturá-las.
+2. Busque `upstream` e compare a versão instalada com `upstream/main`.
+3. Mostre commits, arquivos afetados, conflitos prováveis e migrações.
+4. Faça backup quando houver migração estrutural e aguarde aprovação.
+5. Integre `upstream/main` por merge, preservando a história das duas linhas.
+6. Aplique migrações aprovadas e resolva conflitos sem apagar dados operacionais.
+7. Valide links, frontmatter, schemas, boot, remotos e segurança.
+8. Registre versão e resultado; faça push somente para `origin`, após confirmação.
 
-Se o Workspace modificou uma skill distribuída, não sobrescreva silenciosamente: ofereça manter,
-fundir ou mover a customização para uma extensão local. Em falha, restaure o backup e informe o estado.
+Se o Workspace modificou um arquivo também alterado no WedoOS, ofereça manter, fundir ou mover a
+customização para extensão local. Em falha, aborte o merge quando seguro ou restaure o backup e
+informe o estado exato.
