@@ -11,6 +11,7 @@ estágio de consciência, voz, marca, canal, estratégia, evidências e direitos
 - Estratégia e pilares: `references/estrategia.md`.
 - Produção e reaproveitamento: `references/producao.md`.
 - Carrossel e peças visuais: `references/carrossel.md`.
+- Ficha de post ou carrossel para outra pessoa montar (Canva, Figma), com pré-visualização em HTML: `references/ficha-de-post.md`.
 - Revisão e publicação: `references/publicacao.md`.
 - Para sistema editorial, edição e distribuição: `references/manual.md`.
 
