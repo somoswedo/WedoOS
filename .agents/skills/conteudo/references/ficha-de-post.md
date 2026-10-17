@@ -62,10 +62,40 @@ esboço da hierarquia, não o post final:
 - Salve junto da ficha (`mockups/` da marca da organização ou `entregas/` da entidade) e abra no
   navegador. Avise que é referência para quem monta, não peça pronta.
 
+## Checklist do gancho (card 1)
+
+O gancho só está pronto quando passa nos oito itens. Falhou um, reescreva:
+
+1. **Gera "ué?":** quem lê pensa "como assim?" e precisa resolver.
+2. **Específico:** um concorrente não poderia postar a mesma frase.
+3. **Contradiz:** desafia uma crença ou solução comum, não confirma o óbvio.
+4. **Curto:** primeira linha com até 15 palavras.
+5. **Convicção:** sem "talvez", "às vezes", "pode ser".
+6. **Validação:** o card seguinte conecta com a experiência real do leitor.
+7. **Promessa cumprível:** o resto do carrossel resolve a tensão que o gancho abriu.
+8. **Verdade:** a contradição se sustenta com lógica ou fato; nunca mentira.
+
+## Sinais de texto com cara de IA
+
+Corte se aparecer: emoji enfeitando linha; tríade automática de abstrações ("qualidade, confiança e
+compromisso"); cards e frases todos do mesmo tamanho; abstração onde caberia uma cena; encerramento de
+redação ("em resumo", "portanto"); pergunta morna de abertura ("você já parou para pensar...?");
+pontuação dramática (reticências, exclamação dupla); formalidade engessada para o tom do perfil.
+
+Visual: uma ideia por card, até ~30 palavras por card, um único destaque por card, foto real em vez de
+banco de imagem.
+
 ## Antes de entregar
 
-- Releia contra a seção de voz do guia: palavras proibidas, travessão, promessas sem prova.
-- Leia em voz alta. Se soar como propaganda genérica, reescreva.
+Teste final, nesta ordem:
+
+1. **Voz alta:** leia cards e legenda. Alguma frase daria vergonha de dizer olhando o dono do negócio?
+   Reescreva.
+2. **Caça-lista:** palavras proibidas do guia, travessão e sinais de IA acima.
+3. **Teste do concorrente:** o concorrente poderia postar igual? Falta o fato ou a cena que só este
+   negócio tem.
+4. **Uma CTA só:** conte as ações pedidas.
+5. **Prova real:** todo número, depoimento ou limite de vagas existe fora do post.
 - Nenhum rótulo interno de formato no texto da arte, salvo se o guia permitir.
 - Se a peça foge dos formatos do guia, ofereça um mockup antes da montagem.
 
