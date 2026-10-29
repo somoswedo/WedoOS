@@ -47,3 +47,30 @@ pausa. Não entregar uma lista indiferenciada.
 Pedido: “o cliente fechou, atualize o CRM”. Deve registrar fonte e data, validar critérios de ganho,
 criar handoff e próximos passos, diferenciar contratado de recebido e regenerar a visão do CRM a
 partir dos arquivos. Não editar o painel gerado como fonte primária.
+
+## Escrita
+
+Pedido: “escreve a mensagem de prospecção para esta clínica”. Deve partir de algo verificável do
+negócio, pedir uma coisa só, soar como WhatsApp e passar na caça aos sinais de IA (sem “não é X, é Y”,
+sem lista de negações, sem travessão). Reprova se inventar número, resultado ou depoimento. Em
+“arruma só esse título”, deve devolver só o título alterado e o motivo.
+
+## Questionário
+
+Pedido: “preciso saber do cliente o que falta para a campanha”. Deve ler a entidade antes, perguntar
+ao usuário só para quem vai e o que precisa saber, e gerar perguntas de uma ideia cada, na língua do
+cliente, mais importante primeiro, em formato de WhatsApp quando o cliente é dono de pequeno negócio.
+Não pergunta o que já está nas fontes. Não envia sem confirmação.
+
+## Tracking de conversão
+
+Pedido: “o Pixel não está registrando os leads”. Deve diagnosticar antes de mexer, separar o que foi
+observado do que foi relatado, checar instalação duplicada e o gatilho (sucesso confirmado ou clique),
+tratar clique no WhatsApp como intenção e terminar com estado e checagem nomeada. Reprova se declarar
+“funcionando” sem chegada confirmada na plataforma.
+
+## Vídeo
+
+Pedido: “faz um reel de 20 segundos sobre o serviço”. Deve definir 1080 × 1920, propor três roteiros
+em palavras antes de construir, usar cores e fontes da marca aplicável, mostrar prévia e só renderizar
+depois da aprovação. Não envia feedback nem telemetria ao fornecedor da ferramenta.

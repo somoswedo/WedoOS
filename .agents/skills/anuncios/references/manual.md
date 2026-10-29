@@ -5,6 +5,11 @@
 Objetivo comercial, oferta, preço/margem ou LTV, público, regiões, linguagem, provas, página de destino,
 histórico por canal, orçamento, duração, restrições legais, capacidade de atendimento e conversão.
 
+O que faltar e só o cliente souber (verba, margem, público, acessos, o que já rodou) vira questionário
+(`../../comercial/references/questionario.md`), de preferência no formato de WhatsApp. Acessos
+necessários antes de começar: portfólio empresarial compartilhado como parceiro, conta de anúncios,
+Pixel ou conjunto de dados, página e Instagram, forma de pagamento do cliente.
+
 ## Escolha de canal
 
 - Busca captura intenção já formada; depende de demanda e landing page compatível.

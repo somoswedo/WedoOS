@@ -12,10 +12,15 @@ histórico, decisões, fontes, tarefas, documentos e registro estruturado. Escol
 - Qualificação e oportunidade: `references/qualificacao.md`.
 - Proposta e materiais: `references/proposta.md`.
 - Negociação, fechamento e handoff: `references/fechamento.md`.
+- Questionário para o cliente ou outra pessoa responder (briefing, descoberta, dados que faltam): `references/questionario.md`.
 - Para dossiê, arquitetura de proposta e passagem: `references/manual.md`.
 
 Use linguagem e evidências do cliente sem fabricar urgência, números ou depoimentos. Mudanças
 de valor, etapa, escopo ou condição exigem confirmação e entrada no histórico.
+
+Mensagens de prospecção, follow-up e materiais seguem `../../../sistema/metodologia/escrita.md`
+(seção 6 para mensagem individual). Quando a lacuna do dossiê só o cliente preenche, gere um
+questionário em vez de supor.
 
 ## Dossiê obrigatório
 

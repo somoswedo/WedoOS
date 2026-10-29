@@ -13,9 +13,11 @@ estágio de consciência, voz, marca, canal, estratégia, evidências e direitos
 - Carrossel e peças visuais: `references/carrossel.md`.
 - Ficha de post ou carrossel para outra pessoa montar (Canva, Figma), com pré-visualização em HTML: `references/ficha-de-post.md`.
 - Revisão e publicação: `references/publicacao.md`.
+- Vídeo (reels, stories, motion): `references/producao.md`, seção Vídeo.
 - Para sistema editorial, edição e distribuição: `references/manual.md`.
 
 Conteúdo factual exige fontes. Distingua voz da empresa, voz de um projeto e voz do cliente.
+Todo texto segue `../../../sistema/metodologia/escrita.md`.
 Antes de renderizar peça visual, use `/planejar-entregavel` quando houver mais de uma página.
 
 ## Processo

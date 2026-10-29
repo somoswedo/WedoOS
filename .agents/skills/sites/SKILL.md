@@ -14,6 +14,7 @@ tráfego esperado, concorrentes e modo de marca.
 - Arquitetura e roteiro: `references/arquitetura.md`.
 - Copy e conversão: `references/copy-cro.md`.
 - Construção, qualidade e medição: `references/entrega.md`.
+- Escrita: `../../../sistema/metodologia/escrita.md` (vale para toda a copy).
 - Para descoberta, CRO e QA completo: `references/manual.md`.
 
 Use `/planejar-entregavel` para aprovar páginas e seções antes da construção. Não publique
@@ -25,3 +26,6 @@ Cada página deve ter intenção, público, promessa, prova, objeções, CTA e e
 O conjunto deve ter navegação coerente, estados responsivos, acessibilidade por teclado, contraste,
 semântica, performance, metadados, schema quando pertinente, analytics consentido, formulários com
 mensagens de erro e teste dos caminhos críticos. Registre decisões e pendências de conteúdo.
+
+Antes de mostrar ao cliente, rode a lista de interface e desempenho de `references/entrega.md` (ou as
+skills `web-design-guidelines` e `vercel-react-best-practices`, quando instaladas).

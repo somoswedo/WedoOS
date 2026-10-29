@@ -58,6 +58,19 @@ de uma skill canônica; não que o texto ou a implementação original foi copia
 | marketing-ideas, marketing-psychology | crescimento/conteudo | princípios fundidos; catálogo detalhado pendente |
 | cold-email | comercial/comunicação futura | princípios fundidos; playbook dedicado pendente |
 
+## Outras fontes (2026-10-29)
+
+| Origens | Destino WedoOS | Estado |
+|---|---|---|
+| copywriting, copy-editing, humanizer | `sistema/metodologia/escrita.md` (comum a todas as skills) | fundida |
+| ad-creative (hook system, base de material, especificações) | anuncios/criativos | fundida e ampliada |
+| conversion-tracking, analytics | anuncios/medicao, dados/tracking | fundida e adaptada (WhatsApp, Nuvemshop) |
+| grilling | contrato-de-skill (Como perguntar), planejar-entregavel | fundida |
+| to-questionnaire | comercial/questionario | fundida e adaptada ao WhatsApp |
+| web-design-guidelines, vercel-react-best-practices | sites/entrega | resumida; skills originais podem ser instaladas à parte |
+| hyperframes | conteudo/producao (vídeo) | orientação de uso; a ferramenta é instalada sob demanda |
+| cold-email | comercial (prospecção e follow-up), escrita seção 6 | princípios fundidos; playbook dedicado ainda pendente |
+
 ## Regra de cobertura
 
 Uma capacidade só muda para “fundida” quando há gatilho, entradas, workflow, saída, riscos e pelo

@@ -12,6 +12,13 @@ Avalie necessidade, impacto, urgência, fit, autoridade, processo, orçamento de
 dependências e risco de inércia. Temperatura deve ter justificativa observável. Próximo passo precisa
 de verbo, dono e data; “aguardando” não é ação.
 
+## Prospecção e follow-up
+
+Cada mensagem parte de algo verificável do negócio da pessoa (perfil, Google, site, post recente) e
+pede uma coisa só. Follow-up acrescenta algo novo (um dado, um exemplo, uma pergunta diferente), nunca
+só "e aí, viu minha mensagem?". Registre canal, data, texto enviado e resposta no lead; o próximo
+follow-up tem data. Escrita: `../../../../sistema/metodologia/escrita.md`, seção 6.
+
 ## Arquitetura da proposta
 
 1. Contexto reconhecível pelo cliente.

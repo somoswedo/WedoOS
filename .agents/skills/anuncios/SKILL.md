@@ -17,6 +17,9 @@ economia unitária, região, sazonalidade, estágio de consciência e restriçõ
 Não publique nem altere campanha ativa sem confirmação. Antes do lançamento, valide oferta,
 destino, conversão, tracking, orçamento, região, exclusões e critério de pausa.
 
+Texto de anúncio segue `../../../sistema/metodologia/escrita.md`. Briefing que depende do cliente
+vira questionário (`../comercial/references/questionario.md`).
+
 ## Sequência de decisão
 
 Defina objetivo e conversão; selecione canal pela intenção e capacidade criativa; desenhe campanha,
